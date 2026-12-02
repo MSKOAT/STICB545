@@ -1,5 +1,5 @@
 [project]
-name = "tac"
+name = "tac_sandbox"
 version = "0.1.0"
 description = "Matériel du cours de Traitement automatique de corpus (STIC-B545, ULB)"
 requires-python = ">=3.11,<3.14"
