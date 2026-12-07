@@ -110,3 +110,7 @@ tac_venv/
 .DS_Store
 */tmp/*
 *.xml
+*.iml
+/.idea
+.idea/tac_sandbox.iml
+*.iml
