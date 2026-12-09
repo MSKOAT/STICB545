@@ -113,6 +113,3 @@ tac_venv/
 *.iml
 /.idea
 .idea/tac_sandbox.iml
-*.iml
-*.iml
-*.xml
