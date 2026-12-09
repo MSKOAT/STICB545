@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="ProjectModuleManager">
-    <modules>
-      <module fileurl="file://$PROJECT_DIR$/../tac/.idea/tac.iml" filepath="$PROJECT_DIR$/../tac/.idea/tac.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/tac_sandbox.iml" filepath="$PROJECT_DIR$/.idea/tac_sandbox.iml" />
-    </modules>
-  </component>
-</project>
