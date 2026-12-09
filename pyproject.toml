@@ -27,6 +27,7 @@ dependencies = [
     "pandas==3.0.6",
     "pandas-stubs~=3.0.2",
     "pip>=26.3",
+    "protobuf>=7.36.2",
     "pycountry==26.2.16",
     "pydantic==2.13.5",
     "pypdf==6.19.0",
